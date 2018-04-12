@@ -4,3 +4,6 @@ Edge cases to consider:
 Assumptions:
 - One room corresponds to one bookingId (E.g. If a customer books 3 rooms for more number of people, each of the rooms will have a separate bookingId and 3 bills will be generated for the same)
 - Update invoice not present. If you want to update invoice, update service records and regenerate invoice.
+
+To do:
+- Add, update, delete Service Cost
