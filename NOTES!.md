@@ -8,3 +8,5 @@ Assumptions:
 To do:
 - Add, update, delete Service Cost
 - Report Total Occupancy query is wrong - CHECK!!
+- HOME button in Update Service Record exits app
+- Add service should add values in relations as well
