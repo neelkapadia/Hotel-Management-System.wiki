@@ -2,4 +2,5 @@ Edge cases to consider:
 - Deleting a customer without checking out
 
 Assumptions:
-- One room corresponds to one bookingId (E.g. If a customer books 3 rooms for more number of people, eachof the rooms will have a separate bookingId and 3 bills will be generated for the same)
+- One room corresponds to one bookingId (E.g. If a customer books 3 rooms for more number of people, each of the rooms will have a separate bookingId and 3 bills will be generated for the same)
+- Update invoice not present. If you want to update invoice, update service records and regenerate invoice.
