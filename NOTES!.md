@@ -7,3 +7,4 @@ Assumptions:
 
 To do:
 - Add, update, delete Service Cost
+- Report Total Occupancy query is wrong - CHECK!!
