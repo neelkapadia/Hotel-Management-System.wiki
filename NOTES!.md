@@ -1,6 +1,7 @@
 Edge cases to consider:
 - Deleting a customer without checking out
 - While generating invoice, give an invoice number and customer id such that both are already present. Handle this case!
+- Room table view in checkin depends on the staff id of the staff who is logged in. Without staff id, this table won't be visible.
 
 Assumptions:
 - One room corresponds to one bookingId (E.g. If a customer books 3 rooms for more number of people, each of the rooms will have a separate bookingId and 3 bills will be generated for the same)
