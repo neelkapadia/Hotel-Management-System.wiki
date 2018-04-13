@@ -16,3 +16,18 @@ To do:
 - Report Total Occupancy query is wrong - CHECK!!
 - HOME button in Update Service Record exits app
 - Add service should add values in relations as well
+- While adding customer, add SSN and paymentInformation
+
+Checkin operation:
+1. Add only 1 entry in booking info
+2. Add only 1 entry in bill info
+3. Add only 1 entry in isAssigned
+4. Add only 1 entry in has
+5. Add entries = number of customers, in gets
+6. If presidential suite:
+a. If catering staff and room service staff both are available only then 
+(i) make roomservice staff avail 0
+(ii) add only 1 entry in isAssignedRoomService
+(iii) make catering staff avail 0
+(iv) add only 1 entry in isAssignedCaterer
+
