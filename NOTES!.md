@@ -4,7 +4,7 @@ Edge cases to consider:
 - Room table view in checkin depends on the staff id of the staff who is logged in. Without staff id, this table won't be visible.
 
 Assumptions:
-- One room corresponds to one bookingId (E.g. If a customer books 3 rooms for more number of people, each of the rooms will have a separate bookingId and 3 bills will be generated for the same)
+- One room corresponds to one bookingId (E.g. If a customer books 3 rooms for more number of people, each of the rooms will have a separate bookingId and 3 bills will be generated for the same). You can only select one room during checkin. You can select many customers.
 - Update invoice not present. If you want to update invoice, update service records and regenerate invoice.
 - Cannot the update hotel id and room id associated with a service id. If want to update, then delete existing service record and create new.
 - If a staff added / updated service record, then it is considered that the staff served the customer associated with that service record. Therefore, it will come in the report of which staff served which customers.
