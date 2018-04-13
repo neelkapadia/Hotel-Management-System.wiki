@@ -9,7 +9,7 @@ Assumptions:
 - Cannot the update hotel id and room id associated with a service id. If want to update, then delete existing service record and create new.
 - If a staff added / updated service record, then it is considered that the staff served the customer associated with that service record. Therefore, it will come in the report of which staff served which customers.
 - For reporting occupancy, we are not showing entries with zero occupancy.
-
+- Report between date range, start date is inclusive and end date is exclusive
 
 To do:
 - Add, update, delete Service Cost
