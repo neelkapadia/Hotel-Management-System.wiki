@@ -10,7 +10,8 @@ Assumptions:
 - If a staff added / updated service record, then it is considered that the staff served the customer associated with that service record. Therefore, it will come in the report of which staff served which customers.
 - For reporting occupancy, we are not showing entries with zero occupancy.
 - Report between date range, start date is inclusive and end date is exclusive.
-- Number of people selected for a room would be less than the room capacity.
+- Number of people selected for a room should be less than the room capacity.
+- Check-in time is taken as the time at that instant using Calendar functionality.
 
 To do:
 - Add, update, delete Service Cost
