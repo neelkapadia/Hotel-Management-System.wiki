@@ -24,6 +24,7 @@ Checkin operation:
 1. Add only 1 entry in `booking info`
 2. Add only 1 entry in `bill info`
 3. Add only 1 entry in `isAssigned`
+a. Also set availability of that room to 0. (Should not be visible next time)
 4. Add only 1 entry in `has`
 5. Add entries = number of customers, in `gets`
 6. If presidential suite then:
