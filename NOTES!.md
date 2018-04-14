@@ -3,6 +3,9 @@ Edge cases to consider:
 - While generating invoice, give an invoice number and customer id such that both are already present. Handle this case!
 - Room table view in checkin depends on the staff id of the staff who is logged in. Without staff id, this table won't be visible.
 
+Errors to be fixed:
+- When you login from front desk and go to checkin and then press home, you go to Manager's view
+
 Assumptions:
 - One room corresponds to one bookingId (E.g. If a customer books 3 rooms for more number of people, each of the rooms will have a separate bookingId and 3 bills will be generated for the same). You can only select one room during checkin. You can select many customers.
 - Update invoice not present. If you want to update invoice, update service records and regenerate invoice.
